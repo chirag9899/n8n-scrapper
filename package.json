@@ -1,0 +1,25 @@
+{
+  "name": "twitter-webhook-backend",
+  "version": "0.1.0",
+  "description": "Minimal webhook relay for twitterapi.io tweet_filter events",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "twitterapi",
+    "webhook",
+    "n8n",
+    "render",
+    "railway"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
